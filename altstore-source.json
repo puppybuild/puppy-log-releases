@@ -1,0 +1,33 @@
+{
+  "name": "Puppy Log",
+  "identifier": "app.puppylog.source",
+  "sourceURL": "https://raw.githubusercontent.com/puppybuild/puppy-log-releases/main/altstore-source.json",
+  "iconURL": "https://raw.githubusercontent.com/puppybuild/puppy-log-releases/main/icon.png",
+  "apps": [
+    {
+      "name": "Puppy Log",
+      "bundleIdentifier": "app.puppylog.mobile",
+      "developerName": "Puppy Log",
+      "subtitle": "Pet care for the whole household",
+      "localizedDescription": "One-tap logging, care plans and lessons for your pets, shared with your household.",
+      "iconURL": "https://raw.githubusercontent.com/puppybuild/puppy-log-releases/main/icon.png",
+      "tintColor": "7C5CFF",
+      "category": "lifestyle",
+      "versions": [
+        {
+          "version": "1.0.7",
+          "date": "2026-12-08",
+          "localizedDescription": "First release with iPhone and Android apps. Phones and computers now update themselves. Also: creature avatars, packmate pop-ups, send a pet pack straight to a packmate, photo sync, copyable invites, private to-dos.",
+          "downloadURL": "https://github.com/puppybuild/puppy-log-releases/releases/download/v1.0.7/Puppy-Log-1.0.7-unsigned.ipa",
+          "size": 27229553,
+          "minOSVersion": "15.1"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
