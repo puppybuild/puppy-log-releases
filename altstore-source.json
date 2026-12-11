@@ -15,6 +15,14 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "1.0.13",
+          "date": "2026-12-11",
+          "localizedDescription": "Six new skins with dog and cat names: Cosmic Kibble, Belly Rub, Toebeans, Catnip, Zoomies and Tuxedo. Each one is softer on the eyes and has its own night look. Look & feel now shows a mini preview of every skin. Roomier app icon. Quizzes take you back to Today when you save. Better spacing on desktop windows, split screen and small phones.",
+          "downloadURL": "https://github.com/puppybuild/puppy-log-releases/releases/download/v1.0.13/Puppy-Log-1.0.13-unsigned.ipa",
+          "size": 26956489,
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "1.0.12",
           "date": "2026-12-11",
           "localizedDescription": "Remove in Household now takes someone off every device, and making a new key is your choice instead of automatic (skip it for an extra entry of your own). Desktop photos are kept as files and travel in backups, backup and restore work on desktop, Today has a Next-up card, streaks and a sticker shelf, setup and quizzes auto-save, lessons and settings have one Back that loops you home, you can reorder Home tiles, and Cloudflare is the default connection.",
