@@ -15,6 +15,14 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "1.0.12",
+          "date": "2026-12-11",
+          "localizedDescription": "Remove in Household now takes someone off every device, and making a new key is your choice instead of automatic (skip it for an extra entry of your own). Desktop photos are kept as files and travel in backups, backup and restore work on desktop, Today has a Next-up card, streaks and a sticker shelf, setup and quizzes auto-save, lessons and settings have one Back that loops you home, you can reorder Home tiles, and Cloudflare is the default connection.",
+          "downloadURL": "https://github.com/puppybuild/puppy-log-releases/releases/download/v1.0.12/Puppy-Log-1.0.12-unsigned.ipa",
+          "size": 27299568,
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "1.0.10",
           "date": "2026-12-11",
           "localizedDescription": "Every card flow now has Back and Home, and quizzes save as you go. Lesson pictures are small and sit at the top of the right step. Reminders work on desktop. Pick how long the kennel timer runs. Walk cards link to the plant checker. Snap photos stay after a restart. Backups include your journal, scrapbook and lesson progress.",
