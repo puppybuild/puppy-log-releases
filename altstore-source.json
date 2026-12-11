@@ -15,6 +15,14 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "1.0.10",
+          "date": "2026-12-11",
+          "localizedDescription": "Every card flow now has Back and Home, and quizzes save as you go. Lesson pictures are small and sit at the top of the right step. Reminders work on desktop. Pick how long the kennel timer runs. Walk cards link to the plant checker. Snap photos stay after a restart. Backups include your journal, scrapbook and lesson progress.",
+          "downloadURL": "https://github.com/puppybuild/puppy-log-releases/releases/download/v1.0.10/Puppy-Log-1.0.10-unsigned.ipa",
+          "size": 27256447,
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "1.0.8",
           "date": "2026-12-08",
           "localizedDescription": "Puppy Log 1.0.8: Decide together is now cards (tap any word or rule to change it or comment). Kennel timer on Today. Tap the % ready ring to jump to the next thing. Breed suggestions match your own pet's breed, plus a new Bernese guide. Bigger pet icons, critter background colours you can pick. Snap is now a phone feature. Smaller lesson photos.",
