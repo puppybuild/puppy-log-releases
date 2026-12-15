@@ -15,6 +15,14 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "1.0.16",
+          "date": "2026-12-15",
+          "localizedDescription": "New Check connection page (Household > Check connection): it tests each step between your device and your household server and tells you in plain words which one is failing, with a report you can copy. The app also now remembers why a change could not be sent, instead of only saying it can't reach the server.",
+          "downloadURL": "https://github.com/puppybuild/puppy-log-releases/releases/download/v1.0.16/Puppy-Log-1.0.16-unsigned.ipa",
+          "size": 27036355,
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "1.0.15",
           "date": "2026-12-14",
           "localizedDescription": "Android home-screen icon is bigger and centred on the puppy's face, instead of small and off to one side.",
