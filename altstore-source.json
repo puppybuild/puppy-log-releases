@@ -2,7 +2,7 @@
   "name": "Puppy Log",
   "identifier": "app.puppylog.source",
   "sourceURL": "https://raw.githubusercontent.com/puppybuild/puppy-log-releases/main/altstore-source.json",
-  "iconURL": "https://raw.githubusercontent.com/puppybuild/puppy-log-releases/main/icon.png",
+  "iconURL": "https://github.com/puppybuild/puppy-log-releases/releases/download/v1.0.17/icon_square.png",
   "apps": [
     {
       "name": "Puppy Log",
@@ -10,10 +10,18 @@
       "developerName": "Puppy Log",
       "subtitle": "Pet care for the whole household",
       "localizedDescription": "One-tap logging, care plans and lessons for your pets, shared with your household.",
-      "iconURL": "https://raw.githubusercontent.com/puppybuild/puppy-log-releases/main/icon.png",
+      "iconURL": "https://github.com/puppybuild/puppy-log-releases/releases/download/v1.0.17/icon_square.png",
       "tintColor": "7C5CFF",
       "category": "lifestyle",
       "versions": [
+        {
+          "version": "1.0.17",
+          "date": "2026-12-29",
+          "localizedDescription": "A refreshed puppy icon, clearer setup choices and more room for pet names and quick logging on smaller screens.",
+          "downloadURL": "https://github.com/puppybuild/puppy-log-releases/releases/download/v1.0.17/Puppy-Log-1.0.17-unsigned.ipa",
+          "size": 26342784,
+          "minOSVersion": "15.1"
+        },
         {
           "version": "1.0.16",
           "date": "2026-12-15",
