@@ -2,7 +2,7 @@
   "name": "Puppy Log",
   "identifier": "app.puppylog.source",
   "sourceURL": "https://raw.githubusercontent.com/puppybuild/puppy-log-releases/main/altstore-source.json",
-  "iconURL": "https://github.com/puppybuild/puppy-log-releases/releases/download/v1.0.19/launcher-round.png",
+  "iconURL": "https://github.com/puppybuild/puppy-log-releases/releases/download/v1.0.20/launcher-round.png",
   "apps": [
     {
       "name": "Puppy Log",
@@ -10,10 +10,18 @@
       "developerName": "Puppy Log",
       "subtitle": "Pet care for the whole household",
       "localizedDescription": "One-tap logging, care plans and lessons for your pets, shared with your household.",
-      "iconURL": "https://github.com/puppybuild/puppy-log-releases/releases/download/v1.0.19/launcher-round.png",
+      "iconURL": "https://github.com/puppybuild/puppy-log-releases/releases/download/v1.0.20/launcher-round.png",
       "tintColor": "7C5CFF",
       "category": "lifestyle",
       "versions": [
+        {
+          "version": "1.0.20",
+          "date": "2026-12-30",
+          "localizedDescription": "Better syncing: large histories upload properly, and things logged while offline now reach everyone. You can change a running kennel timer, jump between Feeding, Potty and the feeding plan, and Today starts with a fuller set of tiles.",
+          "downloadURL": "https://github.com/puppybuild/puppy-log-releases/releases/download/v1.0.20/Puppy-Log-1.0.20-unsigned.ipa",
+          "size": 26250078,
+          "minOSVersion": "15.1"
+        },
         {
           "version": "1.0.19",
           "date": "2026-12-30",
