@@ -2,7 +2,7 @@
   "name": "Puppy Log",
   "identifier": "app.puppylog.source",
   "sourceURL": "https://raw.githubusercontent.com/puppybuild/puppy-log-releases/main/altstore-source.json",
-  "iconURL": "https://github.com/puppybuild/puppy-log-releases/releases/download/v1.0.20/launcher-round.png",
+  "iconURL": "https://github.com/puppybuild/puppy-log-releases/releases/download/v1.0.21/launcher-round.png",
   "apps": [
     {
       "name": "Puppy Log",
@@ -10,10 +10,18 @@
       "developerName": "Puppy Log",
       "subtitle": "Pet care for the whole household",
       "localizedDescription": "One-tap logging, care plans and lessons for your pets, shared with your household.",
-      "iconURL": "https://github.com/puppybuild/puppy-log-releases/releases/download/v1.0.20/launcher-round.png",
+      "iconURL": "https://github.com/puppybuild/puppy-log-releases/releases/download/v1.0.21/launcher-round.png",
       "tintColor": "7C5CFF",
       "category": "lifestyle",
       "versions": [
+        {
+          "version": "1.0.21",
+          "date": "2026-12-30",
+          "localizedDescription": "Log a few things in a row and they arrive together, with 30 seconds to undo before they reach anyone else. The desktop app can now ping Hangar when someone logs something, and gives one reminder after 12 quiet hours.",
+          "downloadURL": "https://github.com/puppybuild/puppy-log-releases/releases/download/v1.0.21/Puppy-Log-1.0.21-unsigned.ipa",
+          "size": 26254063,
+          "minOSVersion": "15.1"
+        },
         {
           "version": "1.0.20",
           "date": "2026-12-30",
